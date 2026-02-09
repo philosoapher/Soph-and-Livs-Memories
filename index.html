@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Memories 💕</title>
+
+  <style>
+    
+    body {
+      background-color: #fff0f5;   /* background color */
+      color: #4a1c2f;              /* text color */
+      font-family: "Georgia", serif; /* font */
+    }
+
+    
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 600px;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      background-color: #ff7aa2; /* button color */
+      color: white;
+    }
+
+    button:hover {
+      background-color: #ff5c8a;
+    }
+
+    #memory {
+      margin-top: 30px;
+      font-size: 24px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Click for a memory 💖</h1>
+
+    <button onclick="generate()">Generate</button>
+
+    <p id="memory"></p>
+  </div>
+
+  <script>
+    const memories = [
+      "Our first date when you talked for 3 hours straight to basically a wall. Idk how you put up with that but thank god you did",
+      "That time we laughed until it hurt",
+      "When we stayed up talking all night",
+      "The way you smile when you’re shy",
+      "A random moment that meant everything"
+    ];
+
+    function generate() {
+      const random = Math.floor(Math.random() * memories.length);
+      document.getElementById("memory").innerText = memories[random];
+    }
+  </script>
+
+</body>
+</html>
